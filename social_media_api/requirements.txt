@@ -1,6 +1,6 @@
 asgiref==3.9.0
 dj-database-url==3.0.1
-Django==5.2.4
+Django==5.2.8
 django-csp==4.0
 django-extensions==4.1
 django-filter==25.1

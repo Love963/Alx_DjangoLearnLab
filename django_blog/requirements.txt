@@ -1,5 +1,5 @@
 asgiref==3.9.0
-Django==5.2.4
+Django==5.2.8
 django-csp==4.0
 django-filter==25.1
 djangorestframework==3.16.0
